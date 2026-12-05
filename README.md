@@ -1,4 +1,4 @@
-﻿# English Learning Experience — B1 (trial: Lesson 1.1)
+﻿# English Learning Experience â€” B1 (trial: lesson m1-l1)
 
 Static build of a local-first English course. Open the site: https://ferreiragabrielw.github.io/curso-ingles-b1/
 
